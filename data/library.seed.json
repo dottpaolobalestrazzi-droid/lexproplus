@@ -1,0 +1,58 @@
+[
+  {
+    "id": "doc1",
+    "title": "Formulario processo civile \u2014 Cartabia: atto di citazione",
+    "slug": "form-cartabia-atto-citazione",
+    "content": "Struttura: parti, oggetto, narrazione, diritto, conclusioni, istanze istruttorie.",
+    "metadata": {
+      "materia": [
+        "processo_civile"
+      ],
+      "profili": [
+        "3",
+        "4",
+        "1"
+      ],
+      "tipologia": "formulario",
+      "livello": "intermedio",
+      "licenza": "privata"
+    }
+  },
+  {
+    "id": "doc2",
+    "title": "Formalit\u00e0 atti notarili \u2014 protocollo e intestazione",
+    "slug": "formalita-atti-notarili-protocollo",
+    "content": "Repertorio, raccolta, intestazione Repubblica Italiana, data e comparizione.",
+    "metadata": {
+      "materia": [
+        "notarile"
+      ],
+      "profili": [
+        "2",
+        "3"
+      ],
+      "tipologia": "prassi",
+      "livello": "avanzato",
+      "licenza": "privata"
+    }
+  },
+  {
+    "id": "doc3",
+    "title": "Obbligazioni \u2014 fonti ex art. 1173 c.c. e struttura del vincolo",
+    "slug": "obbligazioni-fonti-1173",
+    "content": "Contratto, fatto illecito, fatto idoneo; rapporto creditorio-debitorio e interessi.",
+    "metadata": {
+      "materia": [
+        "civile_obbligazioni"
+      ],
+      "profili": [
+        "1",
+        "4",
+        "3"
+      ],
+      "tipologia": "dottrina",
+      "livello": "base",
+      "licenza": "pubblica"
+    }
+  }
+]
